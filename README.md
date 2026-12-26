@@ -1,6 +1,6 @@
 # 💜 Violet Pulse – Heart Disease Risk Prediction
 
-A Machine Learning web application built using the **K-Nearest Neighbors (KNN)** algorithm to analyze health details and find the five closest matching patient records from a dataset of 734 records.
+An educational machine learning web application that uses a trained **K-Nearest Neighbors (KNN)** classifier to demonstrate binary heart-disease classification from 11 input features.
 
 ## 🚀 Live Demo
 [https://knnalgorithms-deploy-d289.onrender.com](https://knnalgorithms-deploy-d289.onrender.com/)
@@ -8,8 +8,16 @@ A Machine Learning web application built using the **K-Nearest Neighbors (KNN)**
 ## ✨ Features
 - 11 health-related input features.
 - KNN-based prediction.
-- Finds five closest patient matches.
+- Displays the model prediction and an estimated count of positive neighbor votes. Individual matching patient records are not displayed.
 - Interactive web interface.
+
+## Model workflow
+
+The Flask backend validates inputs, constructs a row in the model's original feature order, and obtains a classification using the saved KNN model. The app derives the displayed vote count from the model's class probability and configured number of neighbors.
+
+## Evaluation and limitations
+
+The training dataset source, train/test split and held-out performance metrics are not documented in this README. These should be recorded before relying on model performance. Neighbor votes are not a clinically validated risk probability. Use synthetic example inputs and do not use this project to make healthcare decisions.
 
 ## 🛠️ Technologies
 - Python
