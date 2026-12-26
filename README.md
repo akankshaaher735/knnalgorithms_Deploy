@@ -1,4 +1,4 @@
-# 💜 Violet Pulse – Heart Disease Risk Prediction
+# Violet Pulse — Educational heart disease classification using KNN.
 
 An educational machine learning web application that uses a trained **K-Nearest Neighbors (KNN)** classifier to demonstrate binary heart-disease classification from 11 input features.
 
