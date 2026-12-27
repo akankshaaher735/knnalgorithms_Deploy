@@ -2,6 +2,10 @@
 
 An educational machine learning web application that uses a trained **K-Nearest Neighbors (KNN)** classifier to demonstrate binary heart-disease classification from 11 input features.
 
+## Application Preview
+
+![Live application interface](assets/application-preview.jpg)
+
 ## 🚀 Live Demo
 [https://knnalgorithms-deploy-d289.onrender.com](https://knnalgorithms-deploy-d289.onrender.com/)
 
